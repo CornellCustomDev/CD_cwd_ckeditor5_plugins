@@ -2,7 +2,7 @@ insertbeginning:
   js:
     js/build/insertbeginning.js: { preprocess: false, minified: true }
   dependencies:
-    - ckeditor5/ckeditor5
+    - core/ckeditor5
 
 # Loaded in the text format configuration form to provide styling for the icon
 # used in toolbar config.
@@ -15,7 +15,7 @@ insertatend:
   js:
     js/build/insertatend.js: { preprocess: false, minified: true }
   dependencies:
-    - ckeditor5/ckeditor5
+    - core/ckeditor5
 
 # Loaded in the text format configuration form to provide styling for the icon
 # used in toolbar config.
@@ -28,7 +28,7 @@ insertafterelement:
   js:
     js/build/insertafterelement.js: { preprocess: false, minified: true }
   dependencies:
-    - ckeditor5/ckeditor5
+    - core/ckeditor5
 
 # Loaded in the text format configuration form to provide styling for the icon
 # used in toolbar config.
@@ -41,7 +41,7 @@ whale:
   js:
     js/build/whale.js: { preprocess: false, minified: true }
   dependencies:
-    - ckeditor5/ckeditor5
+    - core/ckeditor5
 
 # Loaded in the text format configuration form to provide styling for the icon
 # used in toolbar config.
@@ -54,7 +54,7 @@ aside:
   js:
     js/build/aside.js: { preprocess: false, minified: true }
   dependencies:
-    - ckeditor5/ckeditor5
+    - core/ckeditor5
 
 # Loaded in the text format configuration form to provide styling for the icon
 # used in toolbar config.
